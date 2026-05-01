@@ -24,6 +24,23 @@ Then implement working code (HTML/CSS/JS, React, Vue, etc.) that is:
 - Cohesive with a clear aesthetic point-of-view
 - Meticulously refined in every detail
 
+## UX Best Practices
+
+Use the Laws of UX as practical checks while designing, especially when the interface supports real workflows rather than a purely expressive landing page.
+
+- **Reduce decision effort**: Keep primary choices few, obvious, and ordered by importance. Apply Hick's Law and Choice Overload by collapsing advanced or rare options into menus, drawers, filters, or progressive disclosure instead of exposing every control at once.
+- **Group related information**: Use proximity, common region, similarity, and uniform connectedness to make relationships obvious without explanatory text. Controls that affect the same object should sit near it; unrelated controls need visible separation.
+- **Respect working memory**: Chunk dense information into meaningful sections and keep step-by-step tasks externally visible with labels, state, breadcrumbs, or progress indicators. Do not require users to remember prior values, hidden settings, or offscreen context.
+- **Use familiar interaction models**: Jakob's Law and mental models matter more than novelty for core tasks. Navigation, search, forms, tables, filters, destructive actions, and settings should behave like experienced users expect unless there is a strong product-specific reason.
+- **Optimize target size and placement**: Apply Fitts's Law by making frequent and important actions large enough, close to the user's focus, and easy to hit on touch screens. Avoid tiny icon-only controls for primary actions unless the icon is universally recognizable and has a tooltip or accessible label.
+- **Keep feedback fast and continuous**: Respect the Doherty Threshold by making interactions feel immediate. Show pressed, loading, success, empty, error, and disabled states; use optimistic feedback where appropriate; use skeletons or progress affordances for slower work.
+- **Guide attention deliberately**: Use selective attention and the Von Restorff Effect sparingly to make the next best action, current status, or critical exception stand out. If everything is visually loud, nothing is.
+- **Prioritize beginnings, endings, and progress**: Use the Serial Position Effect, Goal-Gradient Effect, Zeigarnik Effect, and Peak-End Rule by making first-run states clear, progress visible, completion satisfying, and unfinished work recoverable.
+- **Handle complexity honestly**: Apply Occam's Razor and Tesler's Law together. Remove accidental complexity, but do not hide necessary complexity so deeply that expert users lose control; graduate advanced workflows into well-labeled secondary surfaces.
+- **Be forgiving at boundaries**: Follow Postel's Law in forms and inputs. Accept common variants, preserve user-entered data across errors, make validation specific and actionable, and avoid punishing harmless formatting differences.
+- **Design for active users**: The Paradox of the Active User means people try the interface before reading instructions. Make the first useful action discoverable, offer contextual help at the moment of need, and avoid relying on visible explanatory copy as the primary usability mechanism.
+- **Use aesthetics to support usability**: The Aesthetic-Usability Effect can increase confidence, but polish must reinforce clarity. Visual flourishes cannot compensate for unclear hierarchy, missing states, inaccessible controls, or broken workflows.
+
 ## Frontend Aesthetics Guidelines
 
 Focus on:
